@@ -1,0 +1,23 @@
+# Virtual env
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+*.csv
+*.tsv
+*.xlsx
+
+# ML model files
+*.pkl
+*.h5
+*.joblib
+*.pt
+
+# Logs
+*.log
